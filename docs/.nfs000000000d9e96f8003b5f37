@@ -19,4 +19,14 @@ only; never rewrite history.
 | verbatim PR (per #134) | Require verbatim quotes with --target | ABSORBED (phase 1) | `validate-findings.cjs` |
 | PRs #25/#26/#48 | Artifact existence checks | ABSORBED (phase 1) | `validate-coverage-ledger.cjs` |
 | fail-closed PR (per #128) | Fail closed when sandbox missing | ABSORBED (phase 1) | `check-sandbox.cjs` |
+| Nacodex #1 | Report text copies target strings unescaped | ADOPTED (phase 2, rule) | SKILL.md untrusted-content rule |
+| Nacodex #2 | Findings validator lacks field caps / work budget | ABSORBED (phase 2) | `validate-findings.cjs` LIMITS |
+| Nacodex #3 | No schema_version in run files | ABSORBED (phase 2) | both validators require it |
+| Nacodex #4 | No cross-check between ledger and findings | ABSORBED (phase 2) | `validate-cross-check.cjs` |
+| Nacodex #5 | Duplicated security-critical helpers | ABSORBED (phase 2) | `shared.cjs` |
+| Nacodex #6 | Validators refuse all input on Windows | RESOLVED-BY-DESIGN (phase 2) | 玄鉴 validators use plain reads, no O_NOFOLLOW dependency |
+| Nacodex #7 | No untrusted-content statement | ABSORBED (phase 2) | SKILL.md hard rule |
+| Nacodex #8 | No secret masking rule | ABSORBED (phase 2) | SKILL.md hard rule |
+| Nacodex #9 | Safe-path check rejects valid POSIX names | RESOLVED-BY-DESIGN (phase 2) | `shared.cjs` isSafeRelativePath |
+| Nacodex #10 | BOM makes valid input fail confusingly | ABSORBED (phase 2) | `shared.cjs` stripBom |
 | remaining 60+ PRs | various | PENDING triage (phase 2) | triage matrix |

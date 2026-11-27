@@ -24,6 +24,9 @@ them.
 | Coverage ledger accepts artifacts that don't exist (#158) | `validate-coverage-ledger.cjs` verifies every referenced artifact **exists on disk** and its SHA-256 matches the recorded digest |
 | Sandbox constraints are prose-only (#128) | `check-sandbox.cjs` is a **fail-closed** machine gate: no sandbox declaration → audit cannot reach `confirmed` |
 | No governance files (#154) | CONTRIBUTING, SECURITY, issue templates, CI all shipped |
+| No cross-check between ledger and findings (Nacodex #4) | `validate-cross-check.cjs` matches fingerprints in both directions |
+| No untrusted-content statement / secret masking (Nacodex #7/#8) | Hard rules in SKILL.md, binding on every prompt and artifact |
+| Windows: validators refuse all input (Nacodex #6) | Resolved by design — no O_NOFOLLOW dependency; CI runs on windows-latest |
 
 ## Repository layout
 
@@ -37,12 +40,13 @@ docs/ABSORPTION-LEDGER.md  every absorbed upstream issue/PR, tracked
 ## Usage
 
 ```bash
-node skills/xuanjian-audit/validate-findings.cjs <output-dir>/findings.json
-node skills/xuanjian-audit/validate-coverage-ledger.cjs <output-dir>/coverage-ledger.json
+node skills/xuanjian-audit/validate-findings.cjs <output-dir>/findings.json --target <repo-root>
+node skills/xuanjian-audit/validate-coverage-ledger.cjs <output-dir>/coverage-ledger.json --root <output-dir>
+node skills/xuanjian-audit/validate-cross-check.cjs <output-dir>/findings.json <output-dir>/coverage-ledger.json
 node skills/xuanjian-audit/check-sandbox.cjs <output-dir>/sandbox.json
 ```
 
-All three must pass before any finding may be marked `confirmed`.
+All four must pass before any finding may be marked `confirmed`.
 
 ## License
 

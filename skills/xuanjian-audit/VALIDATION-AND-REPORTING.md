@@ -113,6 +113,7 @@ Run:
 ```sh
 node <skill-dir>/validate-findings.cjs <output-dir>/findings.json --target <repo-root>
 node <skill-dir>/validate-coverage-ledger.cjs <output-dir>/coverage-ledger.json --root <output-dir>
+node <skill-dir>/validate-cross-check.cjs <output-dir>/findings.json <output-dir>/coverage-ledger.json
 ```
 
 Fix every structural and semantic error before continuing. The findings validator rejects input beyond 5 MiB, 1,000 top-level findings, or 64 nesting levels, and caps reported error output at 100 messages. Validator success proves format and ledger consistency only.
