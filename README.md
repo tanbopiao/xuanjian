@@ -58,3 +58,7 @@ MIT — see [LICENSE](LICENSE) (original Cloudflare copyright preserved) and
 The upstream community — especially the authors of upstream issues #114,
 #128, #134, #152, #154, #158 — identified every gap fixed here. This fork is
 built on their work.
+
+Full credit roll — all 124 upstream contributors — is in
+[ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md). Every PR and issue author is
+dispositioned in the triage matrix and welcome to shepherd their fix here.
