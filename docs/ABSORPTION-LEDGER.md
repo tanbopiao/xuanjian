@@ -33,3 +33,7 @@ only; never rewrite history.
 | PR #140 | Timing side-channel credential checks | ABSORBED (phase 2) | ATTACK-CLASSES.md |
 | PR #90 | CWE / CVSS / references fields | ABSORBED (phase 2) | report-schema.json + converter pass-through |
 | remaining 60+ PRs | various | PENDING triage (phase 2) | triage matrix |
+
+## Publication record (append-only)
+
+- **2026-11-28** — XuanJian published as `tanbopiao/xuanjian` (public, topics: security/audit/llm-agents/sarif/hard-fork/code-review), 4 commits (94621fd → b4888ed). Fork announcement issue opened upstream: cloudflare/security-audit-skill#171 (invitation to all PR/issue authors; @-mentions limited to #114 author, Nacodex auditor, and 5 most prolific contributors). Triage-matrix summary comment posted on upstream #114. Authorized by ZONGYUAN 2026-11-28 "现在就推，对所有参与者邀约".
