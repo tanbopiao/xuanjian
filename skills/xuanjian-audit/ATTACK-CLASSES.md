@@ -111,6 +111,7 @@ Pursue anomalies inside your assigned scope until the invariant is settled. If s
 **Obvious things** (subagent_type: `general`)
 Other agents hunt subtle bugs. This agent checks the basic exposures that are easy to overlook because everyone assumes someone else already checked them:
 - Are there any hardcoded passwords, API keys, tokens, or secrets in the source? (grep for `password`, `secret`, `apikey`, `token`, `Bearer`, `-----BEGIN`, common default passwords)
+- **Timing side channels in credential verification** (absorbed from upstream #140): comparisons of secret values (API keys, tokens, HMAC signatures, webhook signatures) using ordinary equality operators or early-exit comparisons can leak information through timing. Prefer established constant-time comparison functions such as Node.js `crypto.timingSafeEqual()`, Python `hmac.compare_digest()`, or Go `crypto/subtle.ConstantTimeCompare()`. Consider length-mismatch handling and whether an attacker can observe meaningful timing differences.
 - Are there any TODO/FIXME/HACK/XXX comments that reference security? (`TODO: add auth`, `FIXME: validate input`, `HACK: skip permission check`)
 - Is debug mode / dev mode properly gated? Can it be enabled in production via environment variable, query parameter, or header?
 - Are there test/example/seed credentials that work in production?

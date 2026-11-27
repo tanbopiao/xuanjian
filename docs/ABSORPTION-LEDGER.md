@@ -29,4 +29,7 @@ only; never rewrite history.
 | Nacodex #8 | No secret masking rule | ABSORBED (phase 2) | SKILL.md hard rule |
 | Nacodex #9 | Safe-path check rejects valid POSIX names | RESOLVED-BY-DESIGN (phase 2) | `shared.cjs` isSafeRelativePath |
 | Nacodex #10 | BOM makes valid input fail confusingly | ABSORBED (phase 2) | `shared.cjs` stripBom |
+| PR #8 | findings.json → SARIF 2.1.0 converter | ABSORBED (phase 2) | `findings-to-sarif.cjs` |
+| PR #140 | Timing side-channel credential checks | ABSORBED (phase 2) | ATTACK-CLASSES.md |
+| PR #90 | CWE / CVSS / references fields | ABSORBED (phase 2) | report-schema.json + converter pass-through |
 | remaining 60+ PRs | various | PENDING triage (phase 2) | triage matrix |
