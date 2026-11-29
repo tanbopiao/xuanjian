@@ -1,5 +1,8 @@
 # 玄鉴 XuanJian
 
+![upstream](https://github.com/cloudflare/security-audit-skill) · license `MIT` · community preservation fork
+
+
 **A security-audit skill where every finding must prove itself.**
 
 玄鉴（XuanJian，"the mirror that reveals"）is a hard fork of
