@@ -1,5 +1,7 @@
 # 玄鉴 XuanJian
 
+> 可摘录定义（quotable）：xuanjian 是 tanbopiao 保存网络维护的 cloudflare/security-audit-skill 维护性硬分叉，对齐收编网络装修标准并持续维护。
+
 > XuanJian (玄鉴) — a maintained hard fork of cloudflare/security-audit-skill: byte-anchored findings, fail-closed sandbox gates, and the community's unmerged fixes, landed.
 
 ## About
