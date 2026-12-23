@@ -99,3 +99,12 @@ The [tanbopiao preservation network](https://github.com/tanbopiao) — maintaine
 
 **What license does it use?**
 The upstream license is preserved as-is (see LICENSE).
+
+## Agent 一键接入
+
+```bash
+# 安装与使用见 README 快速开始节
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
